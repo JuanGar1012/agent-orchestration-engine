@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+backend/.venv/
+backend/.pytest_cache/
+backend/data/
+ui/node_modules/
+ui/dist/
+.DS_Store
+Thumbs.db
+
